@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Синтеза — Музыка без границ</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <script>
+  const saved = localStorage.getItem('theme') || 'light';
+  document.documentElement.setAttribute('data-theme', saved);
+</script>
+</head>
+<body>
+  <header class="header">
+  <a href="index.html" class="logo">
+    <i class="fas fa-saxophone"></i>
+      <img src="assets/images/logo.svg" alt="" class="logo_img">  
+  </a>
+
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
+  
+  <nav class="nav-menu">
+    <a href="index.html">Главная</a>
+    <a href="about.html">О нас</a> 
+    <a href="playlist.html">Избранное</a>
+    <a href="player.html">Плеер</a>
+  </nav>
+
+  <div class="header-actions">
+
+    <div class="search-container">
+      <form class="search-form" action="/search" method="GET">
+        <input type="text" name="q" class="search-input" placeholder="Поиск..." autocomplete="off">
+        <button type="submit" class="search-button">
+          <img src="assets/images/lupa.svg" alt="" class="lupa">
+        </button>
+      </form>
+    </div>
+
+    <a href="#"><img src="assets/images/profile_user_account_icon_190938 1.svg" alt="" class="user"></i></a>
+    
+    <label class="theme-switcher">
+      <input type="checkbox" id="theme-checkbox">
+      <div class="toggle-knob"></div>
+    </label>
+
+    <label for="menu-toggle" class="mobile-menu-btn">☰</label>
+  </div>
+</header>
+
+  <section class="hero-section">
+  <h1>Музыка, что <br>синтезирует эмоции</h1>
+  <p>Погрузись в мир звуков, где каждая нота — история</p>
+  <div class="cta-buttons">
+    <a href="player.html" class="btn-primary">Начать слушать</a>
+    <a href="playlist.html" class="btn-secondary">Открыть плейлист</a>
+  </div>
+</section>
+  
+  <main>
+    <!-- Недавно прослушанное -->
+    <section class="content-section">
+  <div class="section-header">
+    <h2 class="section-title">Недавно прослушанное</h2>
+    <a href="#" class="see-all">Показать все</a>
+  </div>
+  <div class="content-scroll-container">
+    <div class="content-scroll">
+      <a href="player.html" class="content-card">
+        <div class="content-card-image">
+          <img src="assets/images/xlov_rizz.jpg" alt="">
+          <div class="play-overlay"><img src="assets/images/xlov_rizz.jpg" alt=""></div>
+        </div>
+        <div class="content-card-title">Rizz</div>
+        <div class="content-card-description">XLOV</div>
+      </a>
+
+      <a href="player.html" class="content-card">
+        <div class="content-card-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+          <img src="assets/images/txt.png" alt="">
+          <div class="play-overlay"><i class="fas fa-play"></i></div>
+        </div>
+        <div class="content-card-title">Deja Vu</div>
+        <div class="content-card-description">TOMORROW X...</div>
+      </a>
+
+      <a href="player.html" class="content-card">
+        <div class="content-card-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+          <img src="assets/images/alnst.jpg" alt="">
+          <div class="play-overlay"><i class="fas fa-play"></i></div>
+        </div>
+        <div class="content-card-title">Ruler of My He...</div>
+        <div class="content-card-description">VIVINOS</div>
+      </a>
+
+      <a href="player.html" class="content-card">
+        <div class="content-card-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+          <img src="assets/images/yuta.png" alt="">
+          <div class="play-overlay"><i class="fas fa-play"></i></div>
+        </div>
+        <div class="content-card-title">Off The Mask</div>
+        <div class="content-card-description">YUTA</div>
+      </a>
+
+      <a href="player.html" class="content-card">
+        <div class="content-card-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+          <img src="assets/images/taemin.png" alt="">
+          <div class="play-overlay"><i class="fas fa-play"></i></div>
+        </div>
+        <div class="content-card-title">Guilty</div>
+        <div class="content-card-description">TAEMIN</div>
+      </a>
+
+      <a href="player.html" class="content-card">
+        <div class="content-card-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+          <img src="assets/images/straykids.jpeg" alt="">
+          <div class="play-overlay"><i class="fas fa-play"></i></div>
+        </div>
+        <div class="content-card-title">Cover me</div>
+        <div class="content-card-description">Stray Kids</div>
+      </a>
+
+      <a href="player.html" class="content-card">
+        <div class="content-card-image" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">
+          <img src="assets/images/monstax.png" alt="">
+          <div class="play-overlay"><i class="fas fa-play"></i></div>
+        </div>
+        <div class="content-card-title">Love Killa</div>
+        <div class="content-card-description">MONSTA X</div>
+      </a>
+
+      <a href="player.html" class="content-card">
+        <div class="content-card-image" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
+          <img src="assets/images/ateezcrazy.png" alt="">
+          <div class="play-overlay"><i class="fas fa-play"></i></div>
+        </div>
+        <div class="content-card-title">Silver Light</div>
+        <div class="content-card-description">ATEEZ</div>
+      </a>
+
+      <a href="player.html" class="content-card">
+        <div class="content-card-image" style="background: linear-gradient(135deg, #fad0c4 0%, #ffd1ff 100%);">
+          <img src="assets/images/stiker.jpg" alt="">
+          <div class="play-overlay"><i class="fas fa-play"></i></div>
+        </div>
+        <div class="content-card-title">Sticker</div>
+        <div class="content-card-description">NCT 127</div>
+      </a>
+
+      <a href="player.html" class="content-card">
+        <div class="content-card-image" style="background: linear-gradient(135deg, #fad0c4 0%, #ffd1ff 100%);">
+          <img src="assets/images/lost.jpeg" alt="">
+          <div class="play-overlay"><i class="fas fa-play"></i></div>
+        </div>
+        <div class="content-card-title">LosT</div>
+        <div class="content-card-description">Bring Me The Horizon</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+    <!-- Рекомендации -->
+    <section class="content-section">
+  <div class="section-header">
+    <h2 class="section-title">Рекомендации для вас</h2>
+    <a href="#" class="see-all">Показать все</a>
+  </div>
+  <div class="content-grid">
+    <a href="playlist.html" class="content-card">
+      <div class="content-card-image" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">
+        <img src="assets/images/txtsugar.jpg" alt="">
+        <div class="play-overlay"><i class="fas fa-play"></i></div>
+      </div>
+      <div class="content-card-title">Sugar Rush Ride</div>
+      <div class="content-card-description">TOMORROW X...</div>
+    </a>
+
+    <a href="playlist.html" class="content-card">
+      <div class="content-card-image" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
+        <img src="assets/images/kinn.png" alt="">
+        <div class="play-overlay"><i class="fas fa-play"></i></div>
+      </div>
+      <div class="content-card-title">Free Fall</div>
+      <div class="content-card-description">Slot Machine</div>
+    </a>
+
+    <a href="playlist.html" class="content-card">
+      <div class="content-card-image" style="background: linear-gradient(135deg, #fad0c4 0%, #ffd1ff 100%);">
+        <img src="assets/images/unfor_serafim.jpg" alt="">
+        <div class="play-overlay"><i class="fas fa-play"></i></div>
+      </div>
+      <div class="content-card-title">UNFORGIVEN</div>
+      <div class="content-card-description">LE SSERAFIM</div>
+    </a>
+
+    <a href="playlist.html" class="content-card">
+      <div class="content-card-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+        <img src="assets/images/blinkgone.png" alt="">
+        <div class="play-overlay"><i class="fas fa-play"></i></div>
+      </div>
+      <div class="content-card-title">Blink Gone</div>
+      <div class="content-card-description">VIVINOS</div>
+    </a>
+  </div>
+</section>
+
+    <!-- Жанры -->
+    <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Жанры</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <section class="content-section">
+        <div class="section-header">
+            <h2 class="section-title">Жанры</h2>
+            <a href="#" class="see-all">Показать все</a>
+        </div>
+        <div class="genre-grid">
+            <a href="playlist.html" class="genre-card">
+                <div>Хип-хоп</div>
+            </a>
+
+            <a href="playlist.html" class="genre-card">
+                <div>Джаз</div>
+            </a>
+
+            <a href="playlist.html" class="genre-card">
+                <div>Рок</div>
+            </a>
+
+            <a href="playlist.html" class="genre-card">
+                <div>Блюз</div>
+            </a>
+
+            <a href="playlist.html" class="genre-card">
+                <div>Р&Б</div>
+            </a>
+
+            <a href="playlist.html" class="genre-card">
+                <div>Поп</div>
+            </a>
+        </div>
+    </section>
+</body>
+</html>
+
+    <!-- Алгоритм -->
+        <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Что говорят слушатели</h2>
+            <div class="testimonial-card">
+                <img src="assets/images/арсен.jpg" alt="" class="author-avatar">
+                <p class="testimonial-text">
+                    "Синтеза изменила моё восприятие музыки. Качество звука - божественное!"
+                </p>
+                <div class="testimonial-author">
+                    <p class="author-name">Карапетян Арсен</p>
+                    <p class="author-role">Музыкальный продюсер</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+  <div class="footer-content">
+    <div class="footer-block">
+      <h3>Синтеза</h3>
+      <p>Музыкальная платформа нового поколения</p>
+    </div>
+    <div class="footer-block">
+      <h3>Разделы</h3>
+      <a href="index.html">Главная</a>
+      <a href="playlists.html">Избранное</a>
+      <a href="about.html">О нас</a>
+    </div>
+    <div class="footer-block">
+      <h3>Поддержка</h3>
+      <a href="contacts.html">Контакты</a>
+      <a href="faq.html">FAQ</a>
+      <a href="help.html">Помощь</a>
+    </div>
+    <div class="footer-block">
+      <h3>Контакты</h3>
+      <a href="mailto:support@synthesa.ru">support@synthesa.ru</a>
+      <a href="tel:+78005553322">+7 (800) 555-33-22</a>
+      <p>Москва, ул. Музыки, 42</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2024 Синтеза. Все права защищены.</p>
+  </div>
+</footer>
+  
+  <script src="js/main.js"></script>
+
+  <script>
+  // Читаем тему из localStorage
+  const savedTheme = localStorage.getItem('theme') || 'light';
+  document.documentElement.setAttribute('data-theme', savedTheme);
+  
+  // Настраиваем чекбокс
+  const checkbox = document.getElementById('theme-checkbox');
+  checkbox.checked = savedTheme === 'dark';
+  checkbox.addEventListener('change', () => {
+    const newTheme = checkbox.checked ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', newTheme);
+    localStorage.setItem('theme', newTheme);
+  });
+</script>
+</body>
+</html>
