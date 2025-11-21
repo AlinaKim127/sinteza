@@ -1,0 +1,49 @@
+// Кнопка
+@mixin button-base {
+  border: none;
+  border-radius: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: $transition;
+  font-size: 16px;
+  padding: 14px 36px;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+// Карточка
+@mixin card-hover {
+  transition: $transition;
+  cursor: pointer;
+  
+  &:hover {
+    transform: translateY(-8px);
+    background: $dark-hover;
+  }
+}
+
+// Плей-оверлей
+@mixin play-overlay {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  width: 48px;
+  height: 48px;
+  background: $magenta;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: $transition;
+  box-shadow: 0 8px 20px rgba($magenta, 0.4);
+}
+
+@mixin respond($break) {
+  @if $break == sm { @media (min-width: 640px) { @content; } }
+  @else if $break == md { @media (min-width: 768px) { @content; } }
+  @else if $break == lg { @media (min-width: 1024px) { @content; } }
+  @else if $break == xl { @media (min-width: 1280px) { @content; } }
+}

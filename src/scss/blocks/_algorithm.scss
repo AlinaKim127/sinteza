@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.testimonials-section {
+    padding: 100px 40px;
+    background: $dark-bg;
+    text-align: center;
+    margin-top: 64px;
+    
+    :root[data-theme="light"] & {
+    background: $light-bg;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonials-section {
+        padding: 60px 20px;
+    }
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 40px;
+    color: $white;
+    opacity: 0;
+    animation: fadeInDown 0.8s ease forwards;
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 24px;
+    }
+}
+
+.testimonial-card {
+    background: $dark-bg;
+    border-style: solid;
+    border-radius: 20px;
+    border-color: $magenta;
+    padding: 25px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s ease forwards;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    :root[data-theme="light"] & {
+    background: $light-bg;
+    }
+}
+
+.testimonial-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(207, 68, 146, 0.1);
+}
+
+.testimonial-text {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: $white;
+    font-style: italic;
+    :root[data-theme="light"] & {
+    color: $dark-bg;
+    }
+}
+
+.author-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: $magenta;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    margin: 0 auto 20px;
+}
+
+.testimonial-author {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.author-name {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: $white;
+    :root[data-theme="light"] & {
+    color: $dark-bg;
+    }
+}
+
+.author-role {
+    font-size: 14px;
+    color: $magenta;
+    margin: 0;
+}
+
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

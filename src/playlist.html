@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Понравившиеся песни — Синтеза</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <script>
+    const saved = localStorage.getItem('theme') || 'light';
+    document.documentElement.setAttribute('data-theme', saved);
+  </script>
+</head>
+<body>
+  @@include('src/html/partials/_header.html')
+
+  <main class="playlist-page">
+    <div class="playlist-header">
+      <div class="playlist-info">
+        <h1>Понравившиеся песни</h1>
+        <div class="playlist-meta">5 треков • 52 минуты</div>
+        <div class="playlist-actions">
+          <button class="btn-primary btn-playlist1"><i class="fas fa-play"></i> Слушать</button>
+          <button class="btn-secondary btn-playlist2"><i class="fas fa-shuffle"></i> Перемешать</button>
+          <button class="btn-secondary btn-playlist3"><i class="fas fa-download"></i> Скачать</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="song-list">
+      <div class="song-item">
+        <div class="song-number">01</div>
+        <img src="assets/images/ateez.jpg" alt="" class="song-cover">
+        <div class="song-info">
+          <div class="song-title">Outlaw</div>
+          <div class="song-artist">ATEEZ</div>
+        </div>
+        <div class="song-duration">2:58</div>
+        <div class="song-play"><i class="fas fa-play"></i></div>
+      </div>
+
+      <div class="song-item">
+        <div class="song-number">02</div>
+        <img src="assets/images/alnst.jpg" alt="" class="song-cover">
+        <div class="song-info">
+          <div class="song-title">Ruler of My Heart</div>
+          <div class="song-artist">VIVINOS</div>
+        </div>
+        <div class="song-duration">2:58</div>
+        <div class="song-play"><i class="fas fa-play"></i></div>
+      </div>
+
+      <div class="song-item">
+        <div class="song-number">03</div>
+        <img src="assets/images/anti_serafim.jpg" alt="" class="song-cover">
+        <div class="song-info">
+          <div class="song-title">ANTIFRAGILE</div>
+          <div class="song-artist">LE SSERAFIM</div>
+        </div>
+        <div class="song-duration">2:58</div>
+        <div class="song-play"><i class="fas fa-play"></i></div>
+      </div>
+
+      <div class="song-item">
+        <div class="song-number">04</div>
+        <img src="assets/images/nct.png" alt="" class="song-cover">
+        <div class="song-info">
+          <div class="song-title">Black on Black</div>
+          <div class="song-artist">NCT U</div>
+        </div>
+        <div class="song-duration">2:58</div>
+        <div class="song-play"><i class="fas fa-play"></i></div>
+      </div>
+
+      <div class="song-item">
+        <div class="song-number">05</div>
+        <img src="assets/images/yuta.png" alt="" class="song-cover">
+        <div class="song-info">
+          <div class="song-title">Off The Mask</div>
+          <div class="song-artist">YUTA</div>
+        </div>
+        <div class="song-duration">2:58</div>
+        <div class="song-play"><i class="fas fa-play"></i></div>
+      </div>
+    </div>
+  </main>
+
+  @@include('src/html/partials/_footer.html')
+  
+  <script src="js/main.js"></script>
+  <script>
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+    
+    const checkbox = document.getElementById('theme-checkbox');
+    checkbox.checked = savedTheme === 'dark';
+    checkbox.addEventListener('change', () => {
+      const newTheme = checkbox.checked ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
+    });
+  </script>
+</body>
+</html>

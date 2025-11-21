@@ -1,0 +1,97 @@
+@import 'variables';
+@import 'mixins';
+
+@import 'blocks/header';
+@import 'blocks/hero';
+@import 'blocks/content-card';
+@import 'blocks/genres';
+@import 'blocks/algorithm';
+@import 'blocks/footer';
+@import 'blocks/playlist';
+@import 'blocks/player';
+@import 'blocks/about'; 
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-stack;
+  background-color: $bg;
+  color: $text;
+  line-height: 1.6;
+  transition: $transition;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button, input, textarea, select {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: $text;
+  font-weight: 600;
+
+  :root[data-theme="light"] & {
+    color: $dark-bg;
+  }
+}
+
+.btn-primary {
+  background: $accent;
+  color: $white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: $transition;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  &:hover {
+    background: $accent-light;
+    transform: scale(1.05);
+  }
+}
+
+.btn-secondary {
+  background: transparent;
+  color: $accent;
+  border: 2px solid $accent;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: $transition;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  &:hover {
+    background: $accent;
+    color: $white;
+  }
+}
+
+.content-wrapper {
+  width: 100%;
+}

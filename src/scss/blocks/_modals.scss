@@ -1,0 +1,46 @@
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba($dark-bg, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  z-index: 2000;
+  transition: $transition;
+
+  &:target {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .modal-content {
+    background: $dark-card;
+    border-radius: 24px;
+    padding: 40px;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    transform: translateY(30px);
+    transition: $transition;
+
+    :root[data-theme="light"] & {
+      background: $light-card;
+    }
+
+    .modal:target & {
+      transform: translateY(0);
+    }
+  }
+
+  .close-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 24px;
+    cursor: pointer;
+    color: $gray-3;
+    text-decoration: none;
+  }
+}

@@ -1,0 +1,78 @@
+// ============================================
+// БРЕНД-ЦВЕТА (для вычислений)
+// ============================================
+$magenta: #CF4492;
+$magenta-light: #ff62b5;
+$gray-1: #333;
+$gray-2: #666;
+$gray-3: #999;
+$white: #fff;
+
+// ============================================
+// ЦВЕТА ТЁМНОЙ ТЕМЫ
+// ============================================
+$dark-bg: #0a0a0a;
+$dark-card: #111;
+$dark-hover: #1a1a1a;
+$dark-border: #333;
+
+// ============================================
+// ЦВЕТА СВЕТЛОЙ ТЕМЫ
+// ============================================
+$light-bg: #f5f5f5;
+$light-card: #fff;
+$light-hover: #e8e8e8;
+$light-border: #ddd;
+
+// ============================================
+// CSS ПЕРЕМЕННЫЕ (динамические)
+// ============================================
+:root {
+  // Светлая тема (дефолт)
+  --bg: #{$light-bg};
+  --card: #{$light-card};
+  --hover: #{$light-hover};
+  --border: #{$light-border};
+  --text: #{$gray-1};
+  --text-secondary: #{$gray-2};
+  --text-muted: #{$gray-3};
+  --accent: #{$magenta};
+  --accent-light: #{$magenta-light};
+}
+
+// Тёмная тема
+:root[data-theme="dark"] {
+  --bg: #{$dark-bg};
+  --card: #{$dark-card};
+  --hover: #{$dark-hover};
+  --border: #{$dark-border};
+  --text: #{$white};
+  --text-secondary: #ccc;
+  --text-muted: #{$gray-3};
+  --accent: #{$magenta};
+  --accent-light: #{$magenta-light};
+}
+
+// ============================================
+// ПЕРЕНАЗНАЧЕНИЕ SCSS ПЕРЕМЕННЫХ
+// ============================================
+// Все $* теперь ссылаются на CSS-переменные
+// Твой код продолжает работать без изменений!
+$bg: var(--bg);
+$card: var(--card);
+$hover: var(--hover);
+$border: var(--border);
+$text: var(--text);
+$text-secondary: var(--text-secondary);
+$text-muted: var(--text-muted);
+$accent: var(--accent);
+$accent-light: var(--accent-light);
+
+// ============================================
+// СТАТИЧНЫЕ ПЕРЕМЕННЫЕ (не меняются)
+// ============================================
+$font-stack: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+$transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+$container-padding: 16px;
+$max-width: 1400px;
+$playlist-max-width: 1200px;

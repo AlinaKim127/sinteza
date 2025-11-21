@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Синтеза — Музыка без границ</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <script>
+  const saved = localStorage.getItem('theme') || 'light';
+  document.documentElement.setAttribute('data-theme', saved);
+</script>
+</head>
+<body>
+  @@include('src/html/partials/_header.html')
+
+  @@include('src/html/partials/_hero.html')
+  
+  <main>
+    <!-- Недавно прослушанное -->
+    @@include('src/html/partials/_recently-played.html')
+
+    <!-- Рекомендации -->
+    @@include('src/html/partials/_recommendations.html')
+
+    <!-- Жанры -->
+    @@include('src/html/partials/_genres.html')
+
+    <!-- Алгоритм -->
+    @@include('src/html/partials/_algorithm.html')
+  </main>
+
+  @@include('src/html/partials/_footer.html')
+  
+  <script src="js/main.js"></script>
+
+  <script>
+  // Читаем тему из localStorage
+  const savedTheme = localStorage.getItem('theme') || 'light';
+  document.documentElement.setAttribute('data-theme', savedTheme);
+  
+  // Настраиваем чекбокс
+  const checkbox = document.getElementById('theme-checkbox');
+  checkbox.checked = savedTheme === 'dark';
+  checkbox.addEventListener('change', () => {
+    const newTheme = checkbox.checked ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', newTheme);
+    localStorage.setItem('theme', newTheme);
+  });
+</script>
+</body>
+</html>
